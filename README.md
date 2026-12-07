@@ -16,16 +16,13 @@ in the real world" — and I spend most of my time closing that gap.
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
 ### AI / ML Frameworks
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=flat&logo=chainlink&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![FAISS](https://img.shields.io/badge/FAISS-Vector_DB-blue?style=flat)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat&logo=openai&logoColor=white)
 ![LLaMA](https://img.shields.io/badge/LLaMA--3-6B3FA0?style=flat&logo=meta&logoColor=white)
 
 ### LLM & GenAI
@@ -33,15 +30,12 @@ in the real world" — and I spend most of my time closing that gap.
 ![NLP](https://img.shields.io/badge/NLP-009688?style=flat&logo=buffer&logoColor=white)
 ![PromptEng](https://img.shields.io/badge/Prompt_Engineering-000000?style=flat&logo=openai&logoColor=white)
 ![MultiAgent](https://img.shields.io/badge/Multi--Agent_Systems-6B3FA0?style=flat&logo=probot&logoColor=white)
-![LLMOps](https://img.shields.io/badge/LLM_Operations-0077B5?style=flat&logo=buffer&logoColor=white)
 
 ### Frameworks & APIs
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Groq](https://img.shields.io/badge/Groq-F54036?style=flat&logo=groq&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat&logo=twilio&logoColor=white)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat&logo=elevenlabs&logoColor=white)
 
 ### Web Technologies
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
@@ -57,13 +51,12 @@ in the real world" — and I spend most of my time closing that gap.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)
 ![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
 
 ## 🚀 Featured Projects
 
 ### Multimodal AI Agent for Customer Support
-> `Python` `FastAPI` `LLaMA-3` `CLIP` `Whisper` `RAG` `FAISS` `LangGraph` `Groq` `ElevenLabs`
+> `Python` `FastAPI` `LLaMA-3` `Whisper` `RAG` `FAISS` `LangGraph` `Groq` `ElevenLabs`
 
 Built a production-grade AI platform that handles customer support through
 voice, text, and images — all in one pipeline.
